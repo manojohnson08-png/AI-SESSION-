@@ -28,6 +28,8 @@ This repository contains all my daily AI training session tasks, coding exercise
 | Day 03 | Task 03 | Pending |
 | Day 04 | Task 04 | Pending |
 | Day 05 | Task 05 | Pending |
+| Day 06 | Task 06 | Pending |
+| Day 07 | Task 07 | Pending |
 
 ## 📂 Repository Structure
 
